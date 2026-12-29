@@ -33,12 +33,13 @@ python3 -I harness.py --selftest
 
 # start a model
 llama-server -m gpt-oss-20b-MXFP4.gguf --host 127.0.0.1 --port 8080 \
-  -np 1 -ngl 99 --n-cpu-moe 14 -fa on -c 8192 --jinja
+  -np 1 -ngl 99 --n-cpu-moe 16 -fa on -c 8192 --jinja
 
 # run both suites
 python3 -I harness.py --suite all --profile gptoss-medium --repeat 5 --max-tokens 4096 --label medium
 ```
 
+- `--n-cpu-moe 16` is the safer setting on 6 GB. The results above used 14, which is about 2 tokens/s faster but ran out of GPU memory in [one of two reruns](bench/raw/gpt-oss-20b-ncmoe-rerun-20261229.md).
 - Sampling settings for each model are in `profiles.json`.
 - The Qwen thinking runs used `llama-server --reasoning-budget 2048`.
 - If your server needs an API key, set `LLAMA_API_KEY` or `LLAMA_API_KEY_FILE`.
