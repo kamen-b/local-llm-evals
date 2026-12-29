@@ -1,0 +1,70 @@
+{
+  "_source": "Sampling settings copied from each model's Hugging Face model card (Qwen/Qwen3.5-4B README, 'Best Practices'). gpt-oss: OpenAI gpt-oss model card (temperature 1.0, top_p 1.0); reasoning effort set via the chat template's reasoning_effort.",
+  "qwen35-instruct": {
+    "sampling": {
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20,
+      "min_p": 0.0,
+      "presence_penalty": 1.5,
+      "repeat_penalty": 1.0
+    },
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "qwen35-think-coding": {
+    "sampling": {
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0,
+      "presence_penalty": 0.0,
+      "repeat_penalty": 1.0
+    },
+    "chat_template_kwargs": {
+      "enable_thinking": true
+    }
+  },
+  "qwen35-think-general": {
+    "sampling": {
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0,
+      "presence_penalty": 1.5,
+      "repeat_penalty": 1.0
+    },
+    "chat_template_kwargs": {
+      "enable_thinking": true
+    }
+  },
+  "gptoss-low": {
+    "sampling": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0
+    },
+    "chat_template_kwargs": {
+      "reasoning_effort": "low"
+    }
+  },
+  "gptoss-medium": {
+    "sampling": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0
+    },
+    "chat_template_kwargs": {
+      "reasoning_effort": "medium"
+    }
+  },
+  "server-defaults": {
+    "sampling": {},
+    "chat_template_kwargs": {}
+  }
+}

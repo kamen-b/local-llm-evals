@@ -1,0 +1,10 @@
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 5930 MiB):
+  Device 0: NVIDIA GeForce RTX 3060 Laptop GPU, compute capability 8.6, VMM: yes, VRAM: 5930 MiB
+load_backend: loaded CUDA backend from engines/llama.cpp/b13554/cuda/libggml-cuda.so
+load_backend: loaded RPC backend from engines/llama.cpp/b13554/cuda/libggml-rpc.so
+load_backend: loaded CPU backend from engines/llama.cpp/b13554/cuda/libggml-cpu-haswell.so
+ggml_backend_cuda_buffer_type_alloc_buffer: allocating 454.63 MiB on device 0: cudaMalloc failed: out of memory
+ggml_gallocr_reserve_n_impl: failed to allocate CUDA0 buffer of size 476710912
+graph_reserve: failed to allocate compute buffers
+llama_init_from_model: failed to initialize the context: failed to allocate compute pp buffers
+llama_bench: error: failed to create context with model 'models/gpt-oss-20b/gpt-oss-20b-MXFP4.gguf'

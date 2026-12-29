@@ -1,0 +1,39 @@
+{
+ "model": "Qwen3.5-4B-Q4_K_M",
+ "build": "b13554-765f2807b",
+ "profile": "qwen35-instruct",
+ "profile_settings": {
+  "sampling": {
+   "temperature": 0.7,
+   "top_p": 0.8,
+   "top_k": 20,
+   "min_p": 0.0,
+   "presence_penalty": 1.5,
+   "repeat_penalty": 1.0
+  },
+  "chat_template_kwargs": {
+   "enable_thinking": false
+  }
+ },
+ "n_ctx": 8192,
+ "repeat": 3,
+ "max_tokens": 2048,
+ "label": "nothink-postclean",
+ "argv": [
+  "harness.py",
+  "--suite",
+  "all",
+  "--profile",
+  "qwen35-instruct",
+  "--repeat",
+  "3",
+  "--label",
+  "nothink-postclean"
+ ],
+ "environment": {
+  "platform_profile": "balanced",
+  "ac_online": true,
+  "gpu_power_limit_w": 80.0
+ },
+ "cool_to": 65.0
+}

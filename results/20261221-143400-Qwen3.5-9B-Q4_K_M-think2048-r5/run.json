@@ -1,0 +1,41 @@
+{
+ "model": "Qwen3.5-9B-Q4_K_M",
+ "build": "b13554-765f2807b",
+ "profile": "qwen35-think-coding",
+ "profile_settings": {
+  "sampling": {
+   "temperature": 0.6,
+   "top_p": 0.95,
+   "top_k": 20,
+   "min_p": 0.0,
+   "presence_penalty": 0.0,
+   "repeat_penalty": 1.0
+  },
+  "chat_template_kwargs": {
+   "enable_thinking": true
+  }
+ },
+ "n_ctx": 8192,
+ "repeat": 5,
+ "max_tokens": 4096,
+ "label": "think2048-r5",
+ "argv": [
+  "harness.py",
+  "--suite",
+  "all",
+  "--profile",
+  "qwen35-think-coding",
+  "--repeat",
+  "5",
+  "--max-tokens",
+  "4096",
+  "--label",
+  "think2048-r5"
+ ],
+ "environment": {
+  "platform_profile": "balanced",
+  "ac_online": true,
+  "gpu_power_limit_w": 80.0
+ },
+ "cool_to": 65.0
+}

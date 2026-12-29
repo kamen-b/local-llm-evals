@@ -1,0 +1,37 @@
+{
+ "label": "post-cleaning-gpu",
+ "note": "after cleaning/repaste; balanced profile, AC",
+ "model": "Qwen3.5-4B-Q4_K_M",
+ "environment": {
+  "platform_profile": "balanced",
+  "ac_online": true,
+  "gpu_power_limit_w": 80.0
+ },
+ "cpu_threads": 0,
+ "start_gpu_temp": 46.0,
+ "timestamp": "2026-12-21T08:31:56",
+ "idle": {
+  "gpu_temp": 41.1,
+  "cpu_temp": 43.5,
+  "gpu_power": 14.7,
+  "fan1_rpm": 2897.6
+ },
+ "load": {
+  "requests": 90,
+  "tg_tps_first_30s": 77.7,
+  "tg_tps_last_60s": 76.8,
+  "tg_drop_pct": 1.2,
+  "first_throttle_s": null,
+  "throttled_pct_of_samples": 0.0,
+  "gpu_temp_max": 63.0,
+  "cpu_temp_max": 74.0,
+  "last60_gpu_clock": 1282.2,
+  "last60_gpu_power": 79.7,
+  "last60_gpu_temp": 62.9,
+  "fan_rpm_max": 4015
+ },
+ "recovery": {
+  "gpu_temp_end": 41.0,
+  "seconds_to_60C": 0.8
+ }
+}

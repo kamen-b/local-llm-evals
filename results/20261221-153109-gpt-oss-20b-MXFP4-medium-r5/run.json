@@ -1,0 +1,40 @@
+{
+ "model": "gpt-oss-20b-MXFP4",
+ "build": "b13554-765f2807b",
+ "profile": "gptoss-medium",
+ "profile_settings": {
+  "sampling": {
+   "temperature": 1.0,
+   "top_p": 1.0,
+   "top_k": 0,
+   "min_p": 0.0,
+   "repeat_penalty": 1.0
+  },
+  "chat_template_kwargs": {
+   "reasoning_effort": "medium"
+  }
+ },
+ "n_ctx": 8192,
+ "repeat": 5,
+ "max_tokens": 4096,
+ "label": "medium-r5",
+ "argv": [
+  "harness.py",
+  "--suite",
+  "all",
+  "--profile",
+  "gptoss-medium",
+  "--repeat",
+  "5",
+  "--max-tokens",
+  "4096",
+  "--label",
+  "medium-r5"
+ ],
+ "environment": {
+  "platform_profile": "balanced",
+  "ac_online": true,
+  "gpu_power_limit_w": 80.0
+ },
+ "cool_to": 65.0
+}
